@@ -1,0 +1,48 @@
+body {
+  padding: 20px;
+  font-family: Arial;
+}
+
+.row {
+  border: 2px solid #777;
+  padding: 20px;
+  margin: 20px 0;
+  background: #f2f2f2;
+}
+
+.box {
+  width: 180px;
+  height: 60px;
+  background: #ccc;
+  border: 2px solid #888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.big {
+  width: 220px;
+  height: 130px;
+}
+
+.flex {
+  display: flex;
+}
+.column {
+  flex-direction: column;
+}
+.between {
+  justify-content: space-between;
+}
+.center {
+  justify-content: center;
+}
+.end {
+  justify-content: flex-end;
+}
+
+.right-group {
+  display: flex;
+}

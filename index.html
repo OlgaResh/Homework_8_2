@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Flex Layouts</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="row flex between">
+      <div class="box">L</div>
+      <div class="box">R</div>
+    </section>
+
+    <section class="row flex between">
+      <div class="box">L</div>
+      <div class="flex right-group">
+        <div class="box">R1</div>
+        <div class="box">R2</div>
+        <div class="box">R3</div>
+      </div>
+    </section>
+
+    <section class="row flex between">
+      <div class="flex">
+        <div class="box">L1</div>
+        <div class="box">L2</div>
+      </div>
+
+      <div class="flex">
+        <div class="box">R1</div>
+        <div class="box">R2</div>
+      </div>
+    </section>
+
+    <section class="row flex end">
+      <div class="box big">BIG</div>
+
+      <div class="flex column">
+        <div class="box">S1</div>
+        <div class="box">S2</div>
+      </div>
+    </section>
+
+    <section class="row flex center">
+      <div class="box big">BIG</div>
+
+      <div class="flex column">
+        <div class="box">TOP</div>
+        <div class="box">BOTTOM</div>
+      </div>
+    </section>
+  </body>
+</html>
